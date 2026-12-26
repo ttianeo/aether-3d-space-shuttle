@@ -4,11 +4,13 @@
 
 **A cinematic real-time 3D WebGL deep-space transit experience built with Three.js, custom GLSL shaders, and procedural Web Audio.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Aether-00d4ff?style=for-the-badge&logo=githubpages&logoColor=white)](https://ttianeo.github.io/aether-3d-space-shuttle/)
-[![Three.js](https://img.shields.io/badge/Three.js-0.187-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Built by Gemini 4 Neon](https://img.shields.io/badge/Built_Entirely_by-Gemini_4_Neon-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](#-credits--authorship)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge)](LICENSE)
+<p align="center">
+  <a href="https://ttianeo.github.io/aether-3d-space-shuttle/"><img src="https://img.shields.io/badge/Live_Demo-Launch_Aether-00d4ff?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://threejs.org/"><img src="https://img.shields.io/badge/Three.js-0.187-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" /></a>
+  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-8.3-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
+  <a href="#-credits--authorship"><img src="https://img.shields.io/badge/Built_Entirely_by-Gemini_4_Neon-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Built by Gemini 4 Neon" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge" alt="License: MITNC-1.0" /></a>
+</p>
 
 [**Live Demo**](https://ttianeo.github.io/aether-3d-space-shuttle/) · [**Features**](#-features) · [**Controls**](#-controls) · [**Quick Start**](#-quick-start) · [**Architecture**](#-architecture) · [**License**](#-license)
 
