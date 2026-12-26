@@ -2,6 +2,7 @@
   "name": "aether-3d-space-shuttle",
   "version": "1.0.0",
   "description": "Cinematic 3D WebGL scene of a futuristic aircraft shuttling through deep space",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "dev": "vite",
