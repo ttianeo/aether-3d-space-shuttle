@@ -145,9 +145,7 @@ The repository ships with a preconfigured GitHub Actions workflow at [`.github/w
 
 ## 📄 License
 
-This project is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)** — SPDX identifier `LicenseRef-MITNC-1.0`. See [`LICENSE`](LICENSE) for the full terms.
-
-> **Note:** `MITNC-1.0` is a custom **source-available** license (not an OSI-approved open-source license). It grants MIT-style permissions to everyone except the Excluded Parties defined in Section 2 of [`LICENSE`](LICENSE), and expressly reserves text-and-data-mining rights against them.
+This project is licensed under [MITNC-1.0](LICENSE).
 
 ---
 
