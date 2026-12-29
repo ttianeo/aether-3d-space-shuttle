@@ -9,7 +9,7 @@
   <a href="https://threejs.org/"><img src="https://img.shields.io/badge/Three.js-0.187-000000?logo=threedotjs&logoColor=white" alt="Three.js" /></a>
   <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-8.3-646CFF?logo=vite&logoColor=white" alt="Vite" /></a>
   <a href="#-credits--authorship"><img src="https://img.shields.io/badge/Built_Entirely_by-Gemini_4_Neon-4285F4?logo=googlegemini&logoColor=white" alt="Built by Gemini 4 Neon" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.1-red.svg" alt="License: MITNC-1.1" /></a>
 </p>
 
 [**Live Demo**](https://ttianeo.github.io/aether-3d-space-shuttle/) · [**Features**](#-features) · [**Controls**](#-controls) · [**Quick Start**](#-quick-start) · [**Architecture**](#-architecture) · [**License**](#-license)
@@ -118,7 +118,7 @@ aether-3d-space-shuttle/
 ├── index.html              # App shell, HUD markup & Google Fonts (Orbitron, JetBrains Mono, Inter)
 ├── vite.config.js          # Vite configuration (relative base path for static hosting)
 ├── package.json            # Dependencies and scripts
-└── LICENSE                 # MITNC-1.0 source-available license
+└── LICENSE                 # MITNC-1.1 source-available license
 ```
 
 ## 🧰 Tech Stack
@@ -145,7 +145,7 @@ The repository ships with a preconfigured GitHub Actions workflow at [`.github/w
 
 ## 📄 License
 
-This project is licensed under [MITNC-1.0](LICENSE).
+This project is licensed under [MITNC-1.1](LICENSE).
 
 ---
 
